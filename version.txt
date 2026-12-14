@@ -12,7 +12,7 @@ TID01,ntbg1.0,ntbg1.0.bin
 
 EAN01,ntbg2.3,ntbg2.3.bin
 
-MUR01,omph2.3,omph2.3.bin
+MUR02,ntbg2.3.1,ntbg2.3.1.bin
 
 
 

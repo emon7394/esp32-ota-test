@@ -10,9 +10,9 @@ AAN01,ntbg1.0,ntbg1.0.bin
 RIB01,ntbg1.0,ntbg1.0.bin
 TID01,ntbg1.0,ntbg1.0.bin
 
-
-MUR01,ntbg2.3,ntbg2.3.bin
 EAN01,ntbg2.3,ntbg2.3.bin
+
+MUR01,omph2.3,omph2.3.bin
 
 
 

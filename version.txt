@@ -1,18 +1,19 @@
-NIS01,omph1.0,omph1.0.bin
-SIB01,omph1.0,omph1.0.bin
-SIB02,omph1.0,omph1.0.bin
-RBI01,omph1.0,omph1.0.bin
-
 BDO02,ntbg1.0,ntbg1.0.bin
 KUM01,ntbg1.0,ntbg1.0.bin
+
+
+NIS01,omph2.3.2,omph2.3.2.bin
+RBI01,omph2.3.2,omph2.3.2.bin
+
+SIB01,omph1.0,omph1.0.bin
+SIB02,omph1.0,omph1.0.bin
 
 AAN01,ntbg1.0,ntbg1.0.bin
 RIB01,ntbg1.0,ntbg1.0.bin
 TID01,ntbg1.0,ntbg1.0.bin
 
-EAN01,ntbg2.3,ntbg2.3.bin
-
-MUR01,omph2.3.2,omph2.3.2.bin
+EAN01,ntbg2.3.2,ntbg2.3.2.bin
+MUR01,ntbg2.3.2,ntbg2.3.2.bin
 
 
 

@@ -4,7 +4,7 @@ KUM01,ntbg1.0,ntbg1.0.bin
 NIS01,omph2.3.2,omph2.3.2.bin
 RBI01,omph2.3.2,omph2.3.2.bin
 
-SIB01,omph2.3.2,omph2.3.2.bin
+SIB01,omph1.0,omph1.0.bin
 SIB02,omph2.3.2,omph2.3.2.bin
 
 EAN01,ntbg3.1,ntbg3.1.bin

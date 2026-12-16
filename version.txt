@@ -8,7 +8,7 @@ SIB01,omph2.3.2,omph2.3.2.bin
 SIB02,omph2.3.2,omph2.3.2.bin
 
 EAN01,ntbg3.0,ntbg3.0.bin
-MUR02,ntbg3.1,ntbg3.1.bin
+MUR01,ntbg3.2,ntbg3.2.bin
 
 AAN01,ntbg2.3.2,ntbg2.3.2.bin
 RIB01,ntbg2.3.2,ntbg2.3.2.bin

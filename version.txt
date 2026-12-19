@@ -8,11 +8,11 @@ SIB01,omph3.2,omph3.2.bin
 SIB02,omph3.2,omph3.2.bin
 
 EAN01,ntbg3.2,ntbg3.2.bin
-MUR01,ntbg3.2,ntbg3.2.bin
+MUR01,omph3.2,omph3.2.bin
 
 AAN01,ntbg3.2,ntbg3.2.bin
 RIB01,ntbg3.2,ntbg3.2.bin
-
+EHE01,ntbg3.2,ntbg3.2.bin
 
 
 
